@@ -1,15 +1,8 @@
-# Reliable Plumbing, Electrical & Handyman Services in Manchester | Trade SOS Services
-
-## Meta Description
-Discover professional plumbing, heating, electrical, and handyman services in Manchester. Trade SOS Services offers reliable, affordable, and expert home solutions you can trust.
-
----
-
 ## Reliable Home Services in Manchester for Modern Living
 
 Maintaining a property in Manchester requires dependable professionals who can handle everything from urgent repairs to ongoing maintenance. Whether you are dealing with emergency plumbing, heating system faults, or electrical issues, having access to trusted experts ensures your home remains safe, functional, and efficient.
 
-At Trade SOS Services (https://www.tradesosservices.co.uk/), we provide a complete range of services tailored to homeowners and landlords across Manchester and nearby areas such as Stockport. Our expertise covers plumbing, heating systems, and electrical rewiring, ensuring every aspect of your property is professionally maintained.
+At Trade SOS Services, we provide a complete range of services tailored to homeowners and landlords across Manchester and nearby areas such as Stockport. Our expertise covers plumbing, heating systems, and electrical rewiring, ensuring every aspect of your property is professionally maintained.
 
 ---
 
